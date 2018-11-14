@@ -25,7 +25,7 @@ If there is at least one valid inventory accessible for your user, you can add a
 
 After filling in the product information, you can click on the second panel of the accordion. This will open the inventory entry informtion, which you should fill in as well. After that you can submit your entry.
 
-== 4. Updating an inventory entry
+## 4. Updating an inventory entry
 Click on the entry you want to change. A modal will appear in which you can click on the edit button. Change something and clic on ((*save*)).
 
 
@@ -33,14 +33,14 @@ Click on the entry you want to change. A modal will appear in which you can clic
 <a href="url"><img src="https://1801674php.azurewebsites.net/Documentation/Wiki%20Pictures/EntryInfoModal.PNG" width="25%" ></a>
 </p>
 
-== 5. Deleting an inventory entry
+## 5. Deleting an inventory entry
 Click on the ((*red x-button*)) on the inventory entry you want to delete.
 
 <p align="center">
 <a href="url"><img src="https://1801674php.azurewebsites.net/Documentation/Wiki%20Pictures/Delete.PNG" width="25%" ></a>
 </p>
 
-== 6. Searching for a specific entry
+## 6. Searching for a specific entry
 Enter any string in the search field and click on the search button next to it. It will search for all entries containing that string in their name within the inventory that is selected at that moment. They will show up as usual.
 
 
@@ -48,7 +48,7 @@ Enter any string in the search field and click on the search button next to it. 
 <a href="url"><img src="https://1801674php.azurewebsites.net/Documentation/Wiki%20Pictures/Search.PNG" width="25%" ></a>
 </p>
 
-== 7. Logout 
+## 7. Logout 
 Click on the white ((*Loggout-button*)) on top right to the title
 
 <p align="center">
