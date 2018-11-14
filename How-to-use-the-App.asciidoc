@@ -1,5 +1,5 @@
 == 1. First login
-If you don't have an account yet, either login with the name *Flo* and password *Test*, which provides a good amount of inventorys and entries or create your own account by clicking on the button with the text ((*First time on our site? Click here!*))
+If you don't have an account yet, either login with the name *Flo* and password *Test*, which provides a good amount of inventorys and entries or create your own account by clicking on the button with the text ((*First time on our site? Click here!*)) 
 
 == 2. Create your first inventory (only if you just created an own account)
 Create your first inventory by clicking on the small plus(+)-button on the right of the inventory select field. After clicking on the button a modal will appear for adding a new inventory
