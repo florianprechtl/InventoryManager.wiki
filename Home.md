@@ -1,4 +1,4 @@
-Welcome to the InventoryManager wiki!
+Welcome to the InventoryManager wiki! Not everything here is perfect, but it hopfully suffieces your needs. Please don't upload any offensive content. Thank you very much and kiitos!
 
 **Here we will explain:**
 *  [What is the use of the App](https://github.com/florianprechtl/InventoryManager/wiki/What-is-the-use-of-the-App)
