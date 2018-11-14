@@ -36,6 +36,10 @@ Click on the entry you want to change. A modal will appear in which you can clic
 == 5. Deleting an inventory entry
 Click on the ((*red x-button*)) on the inventory entry you want to delete.
 
+<p align="center">
+<a href="url"><img src="https://1801674php.azurewebsites.net/Documentation/Wiki%20Pictures/Delete.PNG" width="25%" ></a>
+</p>
+
 == 6. Searching for a specific entry
 Enter any string in the search field and click on the search button next to it. It will search for all entries containing that string in their name within the inventory that is selected at that moment. They will show up as usual.
 
@@ -46,4 +50,8 @@ Enter any string in the search field and click on the search button next to it. 
 
 == 7. Logout 
 Click on the white ((*Loggout-button*)) on top right to the title
+
+<p align="center">
+<a href="url"><img src="https://1801674php.azurewebsites.net/Documentation/Wiki%20Pictures/Logout.PNG" width="25%" ></a>
+</p>
 
