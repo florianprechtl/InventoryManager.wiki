@@ -5,4 +5,3 @@
 * Adding inventories
 * One user can have several inventories
 * Searching for specifix entries
-* Changing inventories your looking
